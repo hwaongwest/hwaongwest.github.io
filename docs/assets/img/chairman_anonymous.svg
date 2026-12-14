@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="익명 남성 프로필 이미지">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dfe7f3"/><stop offset="1" stop-color="#b9c7dc"/>
+    </linearGradient>
+    <linearGradient id="fg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5d7494"/><stop offset="1" stop-color="#3f5273"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <circle cx="200" cy="152" r="68" fill="url(#fg)"/>
+  <path d="M60 400c0-84 58-140 140-140s140 56 140 140z" fill="url(#fg)"/>
+  <path d="M168 248l32 44 32-44z" fill="#e9eef7"/>
+  <path d="M184 262l16 30 16-30" fill="none" stroke="#2f405e" stroke-width="5" stroke-linejoin="round"/>
+</svg>
