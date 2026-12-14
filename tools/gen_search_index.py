@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-HHWSDC 사이트 검색 인덱스 생성 스크립트
+HHWDC 사이트 검색 인덱스 생성 스크립트
 =========================================
 
 docs/ 아래의 모든 HTML 페이지(index.html + pages/*.html)를 읽어
@@ -72,7 +72,7 @@ def build_entry(path, url):
         raw = f.read()
 
     title = get(r"<title>(.*?)</title>", raw)
-    title = title.split("|")[0].strip()  # "| HHWSDC ..." 접미사 제거
+    title = title.split("|")[0].strip()  # "| HHWDC ..." 접미사 제거
 
     desc = html.unescape(get(r'<meta\s+name="description"\s+content="(.*?)"', raw))
 
