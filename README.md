@@ -34,7 +34,7 @@ flowchart LR
     end
 
     FS["📧 FormSubmit.co<br/>(서버리스 메일 전송)"]
-    MAIL["📥 hhwsdc@gmail.com<br/>운영진 수신"]
+    MAIL["📥 hwaongwest@gmail.com<br/>운영진 수신"]
 
     V --> GH
     IDX --> PG
@@ -63,12 +63,12 @@ sequenceDiagram
     participant U as 👤 방문자
     participant B as 🌐 브라우저 (contact.html)
     participant FS as 📧 FormSubmit.co
-    participant M as 📥 hhwsdc@gmail.com
+    participant M as 📥 hwaongwest@gmail.com
 
     U->>B: 청원·문의 폼 작성 후 제출
     B->>B: Honeypot(_honey) 봇 검증
     B->>FS: fetch() 비동기 POST (AJAX)
-    Note over B,FS: 엔드포인트<br/>https://formsubmit.co/ajax/hhwsdc@gmail.com
+    Note over B,FS: 엔드포인트<br/>https://formsubmit.co/ajax/hwaongwest@gmail.com
     FS->>M: 이메일 전송 (제목 [HHWDC] 자동 분류)
     FS-->>B: JSON 응답 (성공 / 실패)
     B-->>U: 제출 완료 안내 메시지 표시
@@ -98,20 +98,20 @@ flowchart LR
 ## 🔗 링크 및 문의처
 * **공식 웹사이트**: [https://hwaongwest.github.io/](https://hwaongwest.github.io/)
 * **공식 GitHub 저장소**: [https://github.com/hwaongwest/](https://github.com/hwaongwest/)
-* **공식 연락처 및 이메일**: [hhwsdc@gmail.com](mailto:hhwsdc@gmail.com)
+* **공식 연락처 및 이메일**: [hwaongwest@gmail.com](mailto:hwaongwest@gmail.com)
 
 ## 📩 문의 폼 및 이메일 전송 (FormSubmit 연동)
 본 웹사이트의 **청원 참여 및 문의 폼**([contact.html](./docs/pages/contact.html))은 정적 페이지 환경에서 서버리스로 이메일을 전송할 수 있는 **FormSubmit.co** 서비스를 사용합니다.
 
 * **전송 방식**: AJAX (`fetch` API) 비동기 POST 요청
-* **API 엔드포인트**: `https://formsubmit.co/ajax/hhwsdc@gmail.com`
+* **API 엔드포인트**: `https://formsubmit.co/ajax/hwaongwest@gmail.com`
 * **주요 보안 및 관리 설정**:
   * **스팸 방지 (Honeypot)**: 봇의 자동 제출을 차단하기 위해 숨겨진 필드 `_honey` 사용
   * **캡차 비활성화 (`_captcha: false`)**: 백그라운드 AJAX 전송을 방해하지 않도록 캡차 비활성화
   * **이메일 제목 커스텀 (`_subject`)**: `[HHWDC] 새로운 의견 및 지지 표명 서명 제출` 로 자동 분류 설정
 * **최초 활성화 방법**:
   1. 홈페이지 문의 폼에 테스트 정보를 입력하여 제출을 진행합니다.
-  2. 수신 이메일 주소(`hhwsdc@gmail.com`)로 전송된 **"FormSubmit Activation"** 활성화 메일을 확인합니다.
+  2. 수신 이메일 주소(`hwaongwest@gmail.com`)로 전송된 **"FormSubmit Activation"** 활성화 메일을 확인합니다.
   3. 메일 내부의 **"Activate Form"** 버튼을 클릭하면 활성화가 완료되며, 이후의 모든 제출 건은 정상 수신됩니다.
 
 ## 📂 공식 문서 자료 목록 (`./docs/document/` 폴더)

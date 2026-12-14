@@ -18,7 +18,7 @@
 
 ## 문의
 
-📧 hhwsdc@gmail.com
+📧 hwaongwest@gmail.com
 
 ---
 

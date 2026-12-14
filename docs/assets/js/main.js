@@ -165,7 +165,7 @@ document.addEventListener('DOMContentLoaded', () => {
       });
 
       // Send the request via FormSubmit AJAX endpoint
-      fetch("https://formsubmit.co/ajax/hhwsdc@gmail.com", {
+      fetch("https://formsubmit.co/ajax/hwaongwest@gmail.com", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
