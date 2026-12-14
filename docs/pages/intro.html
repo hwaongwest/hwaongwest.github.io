@@ -309,6 +309,17 @@
 
 <!-- ===== TIMELINE / 연혁 ===== -->
 <style>
+  /* ---- 역대 회장 연혁 ---- */
+  .chair-history { max-width:860px; margin:0 auto 3.5rem; padding:0 1.5rem; }
+  .chair-history h3 { text-align:center; color:var(--gold,#c9a84c); font-size:1.05rem; letter-spacing:.04em; margin-bottom:1.2rem; }
+  .chair-list { display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; list-style:none; margin:0; padding:0; }
+  .chair-card { background:rgba(255,255,255,.05); border:1px solid rgba(201,168,76,.35); border-radius:12px; padding:1.2rem 1rem; text-align:center; }
+  .chair-card .chair-gen { display:inline-block; font-size:.78rem; font-weight:700; color:#0a1628; background:var(--gold,#c9a84c); border-radius:999px; padding:.15rem .7rem; margin-bottom:.6rem; }
+  .chair-card .chair-name { color:#fff; font-size:1.2rem; font-weight:700; margin-bottom:.3rem; }
+  .chair-card .chair-term { color:rgba(255,255,255,.65); font-size:.88rem; }
+  .chair-card.current { border-color:var(--gold,#c9a84c); box-shadow:0 0 0 1px rgba(201,168,76,.4); }
+  @media (max-width:640px) { .chair-list { grid-template-columns:1fr; } }
+
   /* ---- Timeline wrapper ---- */
   .timeline-section { padding: 6rem 0 7rem; background: linear-gradient(180deg,#0a1628 0%,#071020 100%); }
   .timeline-section .section-title { text-align:center; color:#fff; margin-bottom:.6rem; }
@@ -446,6 +457,28 @@
     <div class="section-tag" style="text-align:center;margin-bottom:.8rem;">연혁 · History</div>
     <h2 class="section-title" id="timeline-sec-title">화서협 오프라인 활동 연혁</h2>
     <p class="timeline-section section-sub" id="timeline-sec-sub">2015년 3월부터 10여 년간 이어져 온 순수 비영리 시민단체의 주도적이고 지속적인 유치 활동 기록</p>
+
+    <!-- 역대 회장 연혁 -->
+    <div class="chair-history">
+      <h3>역대 회장 · Chairpersons</h3>
+      <ul class="chair-list">
+        <li class="chair-card">
+          <span class="chair-gen">제1대</span>
+          <div class="chair-name">김길동 회장</div>
+          <div class="chair-term">2009. 01 ~ 2014. 12</div>
+        </li>
+        <li class="chair-card">
+          <span class="chair-gen">제2대</span>
+          <div class="chair-name">김애화 회장</div>
+          <div class="chair-term">2015. 01 ~ 2026. 12</div>
+        </li>
+        <li class="chair-card current">
+          <span class="chair-gen">제3대</span>
+          <div class="chair-name">김추신 회장</div>
+          <div class="chair-term">2027. 01 ~</div>
+        </li>
+      </ul>
+    </div>
 
     <!-- 탭 스위처 -->
     <div class="timeline-tabs">
