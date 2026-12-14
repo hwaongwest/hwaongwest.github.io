@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>청원 참여 | 화성화옹지구 서부발전 협의회 (화서협)</title>
+  <meta name="description" content="정부 청원24에서 경기남부 국제공항 화옹지구 유치 청원에 서명해주세요. 시민의 목소리가 정부를 움직입니다." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700;900&family=Noto+Sans+KR:wght@300;400;500;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20260606164802" />
+  <style>
+    /* ── PETITION PAGE STYLES ── */
+    :root {
+      --petition-accent: #e8b84b;
+      --petition-red: #e84b4b;
+      --petition-green: #2ecc71;
+    }
+
+    /* HERO OVERRIDE */
+    .petition-hero {
+      position: relative;
+      min-height: 560px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: linear-gradient(135deg, #04101f 0%, #0a1e38 50%, #061428 100%);
+      overflow: hidden;
+      padding: 120px 24px 80px;
+    }
+    .petition-hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(232,184,75,0.18) 0%, transparent 70%);
+    }
+    .petition-hero-content { position: relative; z-index: 2; max-width: 780px; margin: 0 auto; }
+    .petition-hero .urgency-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(232,75,75,0.15); border: 1px solid rgba(232,75,75,0.5);
+      color: #ff7070; font-size: 13px; font-weight: 700; padding: 8px 20px;
+      border-radius: 100px; margin-bottom: 28px; animation: pulse-badge 2s infinite;
+    }
+    @keyframes pulse-badge { 0%,100%{opacity:1} 50%{opacity:0.7} }
+    .petition-hero h1 {
+      font-family: 'Noto Serif KR', serif;
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      font-weight: 900; color: #fff;
+      line-height: 1.25; margin-bottom: 24px;
+    }
+    .petition-hero h1 em { color: var(--petition-accent); font-style: normal; }
+    .petition-hero p { font-size: 1.1rem; color: rgba(255,255,255,0.75); line-height: 1.8; margin-bottom: 40px; }
+    .petition-hero-btns { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+    .btn-petition-main {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: linear-gradient(135deg, #e8b84b, #d4a030);
+      color: #04101f; font-weight: 800; font-size: 1.05rem;
+      padding: 18px 40px; border-radius: 60px; text-decoration: none;
+      box-shadow: 0 8px 32px rgba(232,184,75,0.45);
+      transition: transform .2s, box-shadow .2s;
+    }
+    .btn-petition-main:hover { transform: translateY(-3px); box-shadow: 0 14px 48px rgba(232,184,75,0.6); }
+    .btn-petition-sub {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.25);
+      color: #fff; font-weight: 600; font-size: 1rem;
+      padding: 18px 32px; border-radius: 60px; text-decoration: none;
+      transition: background .2s;
+    }
+    .btn-petition-sub:hover { background: rgba(255,255,255,0.15); }
+
+    /* COUNTER STRIP */
+    .counter-strip {
+      background: #0a1e38; border-top: 1px solid rgba(232,184,75,0.15);
+      border-bottom: 1px solid rgba(232,184,75,0.15);
+      padding: 32px 0;
+    }
+    .counter-inner {
+      max-width: 1100px; margin: 0 auto; padding: 0 24px;
+      display: flex; gap: 0; flex-wrap: wrap;
+      justify-content: center; align-items: stretch;
+    }
+    .counter-item {
+      flex: 1; min-width: 180px; text-align: center;
+      padding: 20px 24px; position: relative;
+    }
+    .counter-item + .counter-item::before {
+      content: '';
+      position: absolute; left: 0; top: 20%; bottom: 20%;
+      width: 1px; background: rgba(255,255,255,0.1);
+    }
+    .counter-num { font-size: 2.4rem; font-weight: 800; color: var(--petition-accent); line-height: 1; margin-bottom: 6px; }
+    .counter-label { font-size: 13px; color: rgba(255,255,255,0.55); letter-spacing: 0.05em; }
+
+    /* WHAT IS CHEONGWON */
+    .what-section { background: #f8f7f4; padding: 80px 24px; }
+    .what-inner { max-width: 980px; margin: 0 auto; }
+    .what-inner .section-tag-dark {
+      display: inline-block; background: #0a1e38; color: var(--petition-accent);
+      font-size: 12px; font-weight: 700; padding: 6px 16px;
+      border-radius: 100px; margin-bottom: 20px; letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .what-inner h2 { font-family: 'Noto Serif KR', serif; font-size: 2rem; color: #04101f; margin-bottom: 16px; }
+    .what-inner > p { font-size: 1rem; color: #444; line-height: 1.9; margin-bottom: 48px; }
+    .what-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
+    .what-card {
+      background: #fff; border-radius: 16px; padding: 32px 28px;
+      border: 1px solid rgba(0,0,0,0.07); box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+      transition: transform .2s, box-shadow .2s;
+    }
+    .what-card:hover { transform: translateY(-4px); box-shadow: 0 8px 32px rgba(0,0,0,0.1); }
+    .what-card .card-icon { font-size: 2.2rem; margin-bottom: 16px; }
+    .what-card h3 { font-size: 1.05rem; font-weight: 700; color: #04101f; margin-bottom: 10px; }
+    .what-card p { font-size: 0.9rem; color: #666; line-height: 1.7; }
+
+    /* HOW TO SIGN — STEP GUIDE */
+    .steps-section { background: #04101f; padding: 80px 24px; }
+    .steps-inner { max-width: 880px; margin: 0 auto; }
+    .steps-inner .sec-badge {
+      display: inline-block; background: rgba(232,184,75,0.15);
+      border: 1px solid rgba(232,184,75,0.3); color: var(--petition-accent);
+      font-size: 12px; font-weight: 700; padding: 6px 16px;
+      border-radius: 100px; margin-bottom: 20px;
+    }
+    .steps-inner h2 { font-family: 'Noto Serif KR', serif; font-size: 2rem; color: #fff; margin-bottom: 12px; }
+    .steps-inner > p { font-size: 0.95rem; color: rgba(255,255,255,0.6); margin-bottom: 52px; }
+    .steps-list { display: flex; flex-direction: column; gap: 0; }
+    .step-item {
+      display: flex; gap: 28px; align-items: flex-start;
+      padding: 32px 0; border-bottom: 1px solid rgba(255,255,255,0.07);
+      position: relative;
+    }
+    .step-item:last-child { border-bottom: none; }
+    .step-num {
+      flex-shrink: 0; width: 52px; height: 52px;
+      background: linear-gradient(135deg, #e8b84b, #d4a030);
+      border-radius: 50%; display: flex; align-items: center; justify-content: center;
+      font-size: 1.3rem; font-weight: 900; color: #04101f;
+      box-shadow: 0 4px 16px rgba(232,184,75,0.4);
+    }
+    .step-body { flex: 1; }
+    .step-body h3 { font-size: 1.1rem; font-weight: 700; color: #fff; margin-bottom: 8px; }
+    .step-body p { font-size: 0.9rem; color: rgba(255,255,255,0.6); line-height: 1.7; margin-bottom: 0; }
+    .step-body .step-tip {
+      margin-top: 12px; padding: 12px 16px;
+      background: rgba(232,184,75,0.08); border-left: 3px solid var(--petition-accent);
+      border-radius: 0 8px 8px 0; font-size: 0.85rem; color: rgba(255,255,255,0.7);
+    }
+    .step-body .step-link {
+      display: inline-flex; align-items: center; gap: 6px;
+      margin-top: 14px; color: var(--petition-accent); font-weight: 600; font-size: 0.9rem;
+      text-decoration: none; border-bottom: 1px solid rgba(232,184,75,0.3);
+      transition: border-color .2s;
+    }
+    .step-body .step-link:hover { border-color: var(--petition-accent); }
+
+    /* WHY IT MATTERS */
+    .matters-section { background: #fff; padding: 80px 24px; }
+    .matters-inner { max-width: 1100px; margin: 0 auto; }
+    .matters-inner .m-tag {
+      display: inline-block; background: rgba(10,30,56,0.07); color: #0a1e38;
+      font-size: 12px; font-weight: 700; padding: 6px 16px;
+      border-radius: 100px; margin-bottom: 20px;
+    }
+    .matters-inner h2 { font-family: 'Noto Serif KR', serif; font-size: 2rem; color: #04101f; margin-bottom: 12px; }
+    .matters-inner > p { font-size: 0.95rem; color: #555; margin-bottom: 48px; }
+    .matters-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 28px; }
+    .matters-card {
+      border-radius: 16px; padding: 32px;
+      background: linear-gradient(135deg, #04101f 0%, #0a1e38 100%);
+      color: #fff; position: relative; overflow: hidden;
+    }
+    .matters-card::before {
+      content: ''; position: absolute; top: -40px; right: -40px;
+      width: 120px; height: 120px;
+      background: radial-gradient(circle, rgba(232,184,75,0.15) 0%, transparent 70%);
+    }
+    .matters-card .mc-icon { font-size: 2rem; margin-bottom: 16px; }
+    .matters-card h3 { font-size: 1.05rem; font-weight: 700; color: var(--petition-accent); margin-bottom: 10px; }
+    .matters-card p { font-size: 0.88rem; color: rgba(255,255,255,0.7); line-height: 1.75; }
+    .matters-card .mc-stat { font-size: 2rem; font-weight: 800; color: #fff; margin: 12px 0 4px; }
+    .matters-card .mc-stat-label { font-size: 0.8rem; color: rgba(255,255,255,0.5); }
+
+    /* VOICE SECTION */
+    .voice-section { background: #f8f7f4; padding: 80px 24px; }
+    .voice-inner { max-width: 900px; margin: 0 auto; text-align: center; }
+    .voice-inner .v-tag {
+      display: inline-block; background: #0a1e38; color: var(--petition-accent);
+      font-size: 12px; font-weight: 700; padding: 6px 16px; border-radius: 100px; margin-bottom: 24px;
+    }
+    .voice-inner h2 { font-family: 'Noto Serif KR', serif; font-size: 2rem; color: #04101f; margin-bottom: 16px; }
+    .voice-inner > p { font-size: 0.95rem; color: #555; line-height: 1.8; margin-bottom: 48px; }
+    .voice-quotes { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; text-align: left; }
+    .voice-quote {
+      background: #fff; border-radius: 16px; padding: 28px;
+      border-left: 4px solid var(--petition-accent);
+      box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+    }
+    .voice-quote p { font-size: 0.9rem; color: #444; line-height: 1.75; font-style: italic; margin-bottom: 16px; }
+    .voice-quote .q-author { font-size: 0.82rem; font-weight: 700; color: #0a1e38; }
+    .voice-quote .q-region { font-size: 0.78rem; color: #999; }
+
+    /* FINAL CTA */
+    .final-cta-section {
+      background: linear-gradient(135deg, #0a1e38 0%, #04101f 100%);
+      padding: 100px 24px; text-align: center; position: relative; overflow: hidden;
+    }
+    .final-cta-section::before {
+      content: ''; position: absolute; inset: 0;
+      background: radial-gradient(ellipse 70% 50% at 50% 100%, rgba(232,184,75,0.12) 0%, transparent 70%);
+    }
+    .final-cta-inner { position: relative; z-index: 2; max-width: 700px; margin: 0 auto; }
+    .final-cta-section h2 {
+      font-family: 'Noto Serif KR', serif; font-size: clamp(1.8rem, 4vw, 2.8rem);
+      color: #fff; margin-bottom: 20px; line-height: 1.3;
+    }
+    .final-cta-section h2 em { color: var(--petition-accent); font-style: normal; }
+    .final-cta-section p { font-size: 1rem; color: rgba(255,255,255,0.65); line-height: 1.8; margin-bottom: 44px; }
+    .final-cta-btns { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+    .share-grid { display: flex; gap: 12px; justify-content: center; margin-top: 32px; flex-wrap: wrap; }
+    .share-btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 12px 24px; border-radius: 60px; font-weight: 600; font-size: 0.88rem;
+      text-decoration: none; transition: transform .2s, opacity .2s;
+      cursor: pointer; border: none;
+    }
+    .share-btn:hover { transform: translateY(-2px); opacity: 0.9; }
+    .share-kakao { background: #FEE500; color: #3C1E1E; }
+    .share-copy  { background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.25); color: #fff; }
+    .share-copy:hover { background: rgba(255,255,255,0.18); }
+
+    /* FAQ */
+    .faq-section { background: #fff; padding: 80px 24px; }
+    .faq-inner { max-width: 760px; margin: 0 auto; }
+    .faq-inner .f-tag {
+      display: inline-block; background: rgba(10,30,56,0.07); color: #0a1e38;
+      font-size: 12px; font-weight: 700; padding: 6px 16px; border-radius: 100px; margin-bottom: 20px;
+    }
+    .faq-inner h2 { font-family: 'Noto Serif KR', serif; font-size: 1.8rem; color: #04101f; margin-bottom: 40px; }
+    .faq-item { border-bottom: 1px solid rgba(0,0,0,0.08); }
+    .faq-q {
+      width: 100%; text-align: left; padding: 22px 0;
+      background: none; border: none; font-size: 0.97rem; font-weight: 700; color: #0a1e38;
+      cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px;
+      font-family: 'Noto Sans KR', sans-serif;
+    }
+    .faq-q .faq-icon { font-size: 1.2rem; transition: transform .3s; flex-shrink: 0; }
+    .faq-q.open .faq-icon { transform: rotate(45deg); }
+    .faq-a { display: none; padding: 0 0 20px; font-size: 0.9rem; color: #555; line-height: 1.8; }
+    .faq-a.open { display: block; }
+
+    /* CONTACT CTA BRIDGE */
+    .contact-bridge {
+      background: #f8f7f4; padding: 60px 24px; text-align: center;
+      border-top: 1px solid rgba(0,0,0,0.06);
+    }
+    .contact-bridge p { font-size: 0.95rem; color: #666; margin-bottom: 20px; }
+    .contact-bridge a {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: #0a1e38; color: #fff; padding: 14px 32px;
+      border-radius: 60px; font-weight: 600; font-size: 0.9rem;
+      text-decoration: none; transition: background .2s;
+    }
+    .contact-bridge a:hover { background: #1a3260; }
+
+    @media (max-width: 600px) {
+      .petition-hero-btns { flex-direction: column; align-items: center; }
+      .final-cta-btns { flex-direction: column; align-items: center; }
+      .step-item { flex-direction: column; gap: 16px; }
+    }
+  </style>
+</head>
+<body>
+<div id="nav-overlay" class="nav-overlay"></div>
+<nav class="navbar scrolled" id="navbar">
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-logo">
+      <img src="../assets/img/hhwsdc-logo.png" alt="HHWSDC 로고" class="logo-stamp" />
+      <div class="logo-text">
+        <span class="logo-ko">화서협</span>
+        <span class="logo-en">HHWSDC</span>
+      </div>
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="메뉴 열기">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="intro.html">🏛️ 협의회 소개</a></li>
+      <li><a href="why.html">📍 화옹지구 당위성</a></li>
+      <li><a href="impact.html">📈 경제적 효과</a></li>
+      <li><a href="noise.html">🌿 소음·생태 공존</a></li>
+      <li><a href="winwin.html">🤝 상생 윈윈 방안</a></li>
+      <li><a href="policy.html">📋 정책 제안</a></li>
+      <li><a href="press.html">📰 언론 및 연구</a></li>
+      <li><a href="documents.html">📂 자료실</a></li>
+      <li><a href="gallery.html">📷 갤러리</a></li>
+      <li><a href="calendar.html">📅 협회일정</a></li>
+      <li><a href="contact.html">✉️ 문의하기</a></li>
+      <li><a href="petition.html" class="nav-cta nav-active">✍️ 청원 참여</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ── HERO ── -->
+<section class="petition-hero">
+  <div class="petition-hero-content">
+    <div class="urgency-badge">🔴 지금 청원이 진행 중입니다</div>
+    <h1>당신의 서명 한 번이<br/><em>화옹지구의 미래</em>를 바꿉니다</h1>
+    <p>
+      정부 공식 청원24에 서명하면 국토교통부·경기도·화성시가 직접 검토합니다.<br/>
+      5만 명 서명 달성 시 <strong style="color:#e8b84b;">정부 공식 답변</strong>이 의무화됩니다.
+    </p>
+    <div class="petition-hero-btns">
+      <a href="https://www.cheongwon.go.kr/" target="_blank" rel="noopener" class="btn-petition-main">
+        ✍️ 지금 바로 청원 서명하기
+      </a>
+      <a href="#how-to" class="btn-petition-sub">
+        📋 서명 방법 안내 보기
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ── COUNTER STRIP ── -->
+<div class="counter-strip">
+  <div class="counter-inner">
+    <div class="counter-item">
+      <div class="counter-num">1,000만+</div>
+      <div class="counter-label">혜택 대상 수도권 남부 주민</div>
+    </div>
+    <div class="counter-item">
+      <div class="counter-num">5만 명</div>
+      <div class="counter-label">정부 공식 답변 의무 기준</div>
+    </div>
+    <div class="counter-item">
+      <div class="counter-num">3분</div>
+      <div class="counter-label">서명에 걸리는 평균 시간</div>
+    </div>
+    <div class="counter-item">
+      <div class="counter-num">100%</div>
+      <div class="counter-label">무료 · 본인인증 후 익명 보호</div>
+    </div>
+  </div>
+</div>
+
+<!-- ── WHAT IS 청원24 ── -->
+<section class="what-section">
+  <div class="what-inner">
+    <div class="section-tag-dark">청원24란?</div>
+    <h2>정부가 만든 공식 국민 청원 플랫폼</h2>
+    <p>
+      청원24(<a href="https://www.cheongwon.go.kr/" target="_blank" rel="noopener" style="color:#0a1e38;font-weight:600;">cheongwon.go.kr</a>)는 대한민국 정부가 운영하는 공식 국민청원 사이트입니다.
+      일정 서명이 모이면 해당 부처가 <strong>공식 답변을 의무적으로 제출</strong>해야 하며,
+      국회 및 행정부 정책에 직접적인 영향을 미칩니다.
+      화옹지구 경기남부 국제공항 유치 청원도 이 채널을 통해 추진되고 있습니다.
+    </p>
+    <div class="what-grid">
+      <div class="what-card">
+        <div class="card-icon">🏛️</div>
+        <h3>정부 공식 채널</h3>
+        <p>행정안전부가 운영하는 공식 국민청원 플랫폼. 개인 서명이 국가 정책 결정 과정에 직접 반영됩니다.</p>
+      </div>
+      <div class="what-card">
+        <div class="card-icon">🔐</div>
+        <h3>안전한 본인인증</h3>
+        <p>공동인증서 또는 간편인증(카카오·네이버 등)으로 안전하게 서명. 개인정보는 법률에 따라 보호됩니다.</p>
+      </div>
+      <div class="what-card">
+        <div class="card-icon">📢</div>
+        <h3>답변 의무화</h3>
+        <p>기준 서명 수 달성 시 담당 부처가 30일 이내 공식 답변을 제출해야 합니다. 실질적인 정책 압력이 됩니다.</p>
+      </div>
+      <div class="what-card">
+        <div class="card-icon">📈</div>
+        <h3>여론 형성 효과</h3>
+        <p>언론과 국회가 청원 서명 수를 주목합니다. 높은 서명 수는 강력한 여론 근거로 작용합니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── HOW TO SIGN ── -->
+<section class="steps-section" id="how-to">
+  <div class="steps-inner">
+    <div class="sec-badge">✍️ 서명 방법 안내</div>
+    <h2>청원24 서명, 이렇게 하세요</h2>
+    <p>3분이면 충분합니다. 아래 단계를 따라 경기남부 국제공항 화옹지구 유치 청원에 서명해주세요.</p>
+
+    <div class="steps-list">
+      <div class="step-item">
+        <div class="step-num">1</div>
+        <div class="step-body">
+          <h3>청원24 사이트 접속</h3>
+          <p>아래 링크를 클릭하여 정부 공식 청원24 홈페이지로 이동합니다.</p>
+          <a href="https://www.cheongwon.go.kr/" target="_blank" rel="noopener" class="step-link">
+            🔗 청원24 바로가기 (cheongwon.go.kr) →
+          </a>
+        </div>
+      </div>
+
+      <div class="step-item">
+        <div class="step-num">2</div>
+        <div class="step-body">
+          <h3>로그인 / 본인 인증</h3>
+          <p>카카오, 네이버, 공동인증서, 휴대폰 인증 중 편한 방법으로 로그인합니다.</p>
+          <div class="step-tip">💡 카카오·네이버 로그인이 가장 빠릅니다. 별도 회원가입 없이 가능!</div>
+        </div>
+      </div>
+
+      <div class="step-item">
+        <div class="step-num">3</div>
+        <div class="step-body">
+          <h3>청원 검색</h3>
+          <p>검색창에 <strong style="color:#e8b84b;">"화옹지구"</strong> 또는 <strong style="color:#e8b84b;">"경기남부 국제공항"</strong>을 입력하여 해당 청원을 찾아주세요.</p>
+          <div class="step-tip">💡 검색 결과에서 「경기남부 국제공항 화성 화옹지구 건설 촉구」 청원을 선택하세요.</div>
+        </div>
+      </div>
+
+      <div class="step-item">
+        <div class="step-num">4</div>
+        <div class="step-body">
+          <h3>청원 내용 확인 후 서명</h3>
+          <p>청원 내용을 읽고 [동의하기] 또는 [서명하기] 버튼을 클릭합니다.</p>
+          <div class="step-tip">💡 서명은 1인 1회만 가능합니다. 만 14세 이상 대한민국 국민이면 누구나 참여할 수 있습니다.</div>
+        </div>
+      </div>
+
+      <div class="step-item">
+        <div class="step-num">5</div>
+        <div class="step-body">
+          <h3>주변에 공유하기 (선택)</h3>
+          <p>가족·이웃·친구에게 이 페이지 또는 청원 링크를 공유하면 더 큰 힘이 됩니다. 서명 한 명이 두 명을 데려오면 목표 달성 속도가 2배 빨라집니다.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── WHY IT MATTERS ── -->
+<section class="matters-section">
+  <div class="matters-inner">
+    <div class="m-tag">왜 서명해야 하나요?</div>
+    <h2>서명 하나가 만드는 변화</h2>
+    <p>청원 서명은 단순한 클릭이 아닙니다. 정부가 귀를 기울이게 만드는 가장 직접적이고 합법적인 시민 행동입니다.</p>
+    <div class="matters-grid">
+      <div class="matters-card">
+        <div class="mc-icon">🏗️</div>
+        <h3>지역 발전의 전환점</h3>
+        <p>50년 이상 낙후된 화옹지구에 국제공항이 들어서면 새로운 경제 중심지로 탈바꿈합니다.</p>
+        <div class="mc-stat">8만+</div>
+        <div class="mc-stat-label">직·간접 고용 창출 예상 (장기)</div>
+      </div>
+      <div class="matters-card">
+        <div class="mc-icon">💰</div>
+        <h3>주민 자산가치 상승</h3>
+        <p>인천 영종도는 공항 개항 후 10년간 부동산 가치가 평균 3배 이상 상승했습니다. 화옹지구도 동일한 기회를 가집니다.</p>
+        <div class="mc-stat">+30~80%</div>
+        <div class="mc-stat-label">주변 지역 자산가치 상승 전망</div>
+      </div>
+      <div class="matters-card">
+        <div class="mc-icon">🎓</div>
+        <h3>자녀 세대의 기회</h3>
+        <p>국제공항 주변 도시로 국제학교, 글로벌 기업, 첨단 일자리가 집중됩니다. 우리 자녀들이 지역을 떠나지 않아도 됩니다.</p>
+        <div class="mc-stat">2배+</div>
+        <div class="mc-stat-label">공항 도시 청년 취업률 격차</div>
+      </div>
+      <div class="matters-card">
+        <div class="mc-icon">📊</div>
+        <h3>정부가 무시할 수 없다</h3>
+        <p>5만 명 서명은 법적 답변 의무를 발생시킵니다. 10만이 넘으면 국회 정책 안건으로 격상될 수 있습니다.</p>
+        <div class="mc-stat">5만 명</div>
+        <div class="mc-stat-label">공식 정부 답변 의무 기준</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── 주민 목소리 ── -->
+<section class="voice-section">
+  <div class="voice-inner">
+    <div class="v-tag">💬 주민의 목소리</div>
+    <h2>이미 서명한 주민들의 이야기</h2>
+    <p>화성·수원·안산·평택 주민들이 왜 이 청원에 참여했는지 들어보세요.</p>
+    <div class="voice-quotes">
+      <div class="voice-quote">
+        <p>"30년째 화옹지구에 살면서 이렇다 할 개발 소식이 없었어요. 공항 유치가 이뤄지면 손자들이 이 지역에 남아 살 수 있을 것 같아서 서명했습니다."</p>
+        <div class="q-author">김○○ 씨</div>
+        <div class="q-region">화성시 서부 거주, 67세</div>
+      </div>
+      <div class="voice-quote">
+        <p>"삼성전자 출장이 잦은데 인천공항까지 거의 2시간이에요. 화옹지구에 공항이 생기면 우리 같은 직장인들 생산성이 엄청 오를 것 같아요."</p>
+        <div class="q-author">이○○ 씨</div>
+        <div class="q-region">수원시 거주, 41세, IT업계</div>
+      </div>
+      <div class="voice-quote">
+        <p>"아이들 교육 때문에 서울 이사를 고민했는데, 공항 도시가 되면 국제학교도 생기고 더 나은 환경이 될 것 같아서 기대하고 있습니다."</p>
+        <div class="q-author">박○○ 씨</div>
+        <div class="q-region">화성시 동탄 거주, 38세, 학부모</div>
+      </div>
+      <div class="voice-quote">
+        <p>"졸업 후 일자리 찾아 수도권으로 갈 생각이었는데, 공항이 생기면 화옹지구에도 좋은 회사들이 올 것 같아요. 고향에 남고 싶습니다."</p>
+        <div class="q-author">최○○ 씨</div>
+        <div class="q-region">안산시 거주, 26세, 취준생</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FAQ ── -->
+<section class="faq-section">
+  <div class="faq-inner">
+    <div class="f-tag">자주 묻는 질문</div>
+    <h2>청원 서명 전에 궁금하신가요?</h2>
+
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">
+        서명하면 개인정보가 공개되나요?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-a">
+        아닙니다. 정부 청원24 시스템은 서명자의 개인정보를 일반에 공개하지 않습니다. 서명 수만 집계되며, 개인정보보호법에 따라 안전하게 보호됩니다.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">
+        화성시민이 아니어도 서명할 수 있나요?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-a">
+        네, 가능합니다. 경기남부 국제공항은 수원·용인·안산·평택·시흥 등 수도권 남부 전체에 영향을 미치는 국가 인프라 사업입니다. 만 14세 이상 대한민국 국민이면 누구나 서명에 참여할 수 있습니다.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">
+        서명이 실제로 효과가 있나요?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-a">
+        네. 청원24는 법적 근거가 있는 공식 채널입니다. 기준 서명 수 달성 시 담당 부처(국토교통부 등)가 공식 검토 후 30일 이내 답변을 의무적으로 제출해야 합니다. 또한 청원 서명 수는 언론 보도 및 정치권의 주목을 받아 여론 형성에 직접적인 영향을 줍니다.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">
+        공항이 생기면 소음 피해는 없나요?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-a">
+        화옹지구는 서해안 간척지로, 주거 밀집 지역과 충분한 이격 거리를 확보할 수 있습니다. 또한 현대 공항은 소음 방지 설계가 의무화되어 있으며, 화서협은 소음 영향 최소화 방안을 별도로 제안하고 있습니다. <a href="noise.html" style="color:#0a1e38;font-weight:600;">소음·생태 공존 방안 상세 보기 →</a>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">
+        이 사이트와 청원24는 어떤 관계인가요?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-a">
+        본 사이트(hhwsdc.github.io)는 화성화옹지구 서부발전 협의회(화서협)가 운영하는 민간 정보 사이트입니다. 청원24(cheongwon.go.kr)는 정부가 운영하는 별도의 공식 사이트이며, 서명은 반드시 청원24에서 직접 진행해야 합니다.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FINAL CTA ── -->
+<section class="final-cta-section">
+  <div class="final-cta-inner">
+    <h2>지금 이 순간,<br/><em>당신의 서명</em>이 필요합니다</h2>
+    <p>
+      화옹지구의 50년 숙원이 이루어지느냐, 또다시 미뤄지느냐는<br/>
+      지금 우리 시민들이 얼마나 목소리를 높이느냐에 달려 있습니다.<br/>
+      3분의 시간으로 지역의 미래를 바꿀 수 있습니다.
+    </p>
+    <div class="final-cta-btns">
+      <a href="https://www.cheongwon.go.kr/" target="_blank" rel="noopener" class="btn-petition-main">
+        ✍️ 청원24에서 지금 서명하기
+      </a>
+    </div>
+    <div class="share-grid">
+      <button class="share-btn share-kakao" onclick="shareKakao()">
+        💬 카카오톡으로 공유
+      </button>
+      <button class="share-btn share-copy" onclick="copyLink()">
+        🔗 링크 복사하기
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ── 문의 브릿지 ── -->
+<div class="contact-bridge">
+  <p>청원 관련 문의 또는 협의회에 전달할 의견이 있으신가요?</p>
+  <a href="contact.html">✉️ 문의하기 페이지로 이동 →</a>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <p>© 2026 화성화옹지구 서부발전 협의회 (화서협) (HHWSDC)</p>
+      <p><a href="mailto:hhwsdc@gmail.com" style="color:var(--gold)">hhwsdc@gmail.com</a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+<script>
+  function toggleFaq(btn) {
+    const ans = btn.nextElementSibling;
+    const isOpen = ans.classList.contains('open');
+    document.querySelectorAll('.faq-a.open').forEach(el => el.classList.remove('open'));
+    document.querySelectorAll('.faq-q.open').forEach(el => el.classList.remove('open'));
+    if (!isOpen) { ans.classList.add('open'); btn.classList.add('open'); }
+  }
+
+  function copyLink() {
+    navigator.clipboard.writeText(window.location.href).then(() => {
+      alert('링크가 복사되었습니다! 주변에 공유해주세요 😊');
+    });
+  }
+
+  function shareKakao() {
+    const text = '화옹지구 경기남부 국제공항 유치 청원에 함께해주세요! 정부 청원24에서 서명하면 실제 정책에 영향을 줄 수 있습니다.';
+    const url = 'https://www.cheongwon.go.kr/';
+    window.open(`https://story.kakao.com/share?url=${encodeURIComponent(window.location.href)}&text=${encodeURIComponent(text)}`, '_blank');
+  }
+</script>
+</body>
+</html>
+
