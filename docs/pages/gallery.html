@@ -8,6 +8,21 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700;900&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/style.css?v=20260607113500" />
+<style>
+  .gallery-tabs{display:flex;gap:14px;flex-wrap:wrap;margin:0 0 18px}
+  .gallery-tab{flex:1 1 280px;display:flex;align-items:center;gap:14px;text-align:left;padding:16px 18px;border:2px solid #e3e0d8;background:#fff;border-radius:14px;cursor:pointer;font-family:inherit;color:var(--text,#1a2332);transition:all .2s}
+  .gallery-tab:hover{border-color:var(--gold,#c8962a)}
+  .gallery-tab.active{border-color:var(--gold,#c8962a);background:var(--gold-pale,#f5e6c0);box-shadow:0 4px 16px rgba(200,150,42,.18)}
+  .gt-icon{font-size:1.8rem}
+  .gt-text{display:flex;flex-direction:column;gap:2px;flex:1}
+  .gt-text strong{font-size:1.05rem}
+  .gt-text small{font-size:.8rem;color:var(--text-light,#64748b)}
+  .gt-count{min-width:34px;text-align:center;padding:2px 10px;border-radius:999px;background:var(--navy,#0a1628);color:#fff;font-weight:700;font-size:.85rem}
+  .gallery-cat-desc{margin:0 0 20px;color:var(--text-light,#64748b);font-size:.95rem}
+  .gallery-empty{display:none;text-align:center;padding:56px 24px;border:2px dashed #d9d5c8;border-radius:16px;background:#faf8f3;color:var(--text-light,#64748b);line-height:1.8}
+  .gallery-empty .ge-icon{font-size:2.6rem;margin-bottom:6px}
+  .gallery-empty strong{color:var(--navy,#0a1628);font-size:1.1rem}
+</style>
 </head>
 <body>
 <div id="nav-overlay" class="nav-overlay"></div>
@@ -44,7 +59,7 @@
   <div class="page-hero-content">
     <div class="section-tag light">📷 활동 갤러리</div>
     <h1>현장 중심의<br/>행동과 소통의 기록</h1>
-    <p>화서협의 세미나, 기자회견, 주민 간담회 등 주요 활동 사진 모음</p>
+    <p>회원들의 활동과 협의회의 대내외 활동 사진 모음</p>
   </div>
 </section>
 
@@ -52,9 +67,24 @@
   <div class="container">
     <div class="section-header reveal">
       <div class="section-tag">Activity Gallery</div>
-      <h2 class="section-title">주요 활동 현장</h2>
-      <p class="section-desc">지속가능한 화성 서남부 발전과 경기국제공항 유치를 위해 발로 뛴 기록들입니다.</p>
+      <h2 class="section-title">화서협의 활동 기록</h2>
+      <p class="section-desc">회원들이 함께한 순간과 협의회가 대내외 현장에서 발로 뛴 기록을 나누어 담았습니다.</p>
     </div>
+
+    <!-- 갤러리 분류 탭 -->
+    <div class="gallery-tabs reveal" role="tablist" aria-label="갤러리 분류">
+      <button class="gallery-tab" role="tab" data-cat="members" id="tab-members">
+        <span class="gt-icon">👥</span>
+        <span class="gt-text"><strong>회원 한마당</strong><small>회원들이 함께한 모임·봉사·캠페인</small></span>
+        <span class="gt-count" id="count-members">0</span>
+      </button>
+      <button class="gallery-tab" role="tab" data-cat="activity" id="tab-activity">
+        <span class="gt-icon">🏛️</span>
+        <span class="gt-text"><strong>협의회 활동기록</strong><small>세미나·기자회견·간담회·정책 방문 등 대내외 활동</small></span>
+        <span class="gt-count" id="count-activity">0</span>
+      </button>
+    </div>
+    <p class="gallery-cat-desc" id="catDesc"></p>
 
     <!-- 연도별 필터 버튼 -->
     <div class="gallery-filters reveal">
@@ -69,7 +99,7 @@
     <div class="gallery-grid">
       <!-- 2026년 -->
       <!-- Card 1 -->
-      <div class="gallery-card reveal" data-year="2026" onclick="openLightbox('../assets/img/gallery/photo1.png', '항공기 소음 문제 및 경기국제공항 대안 마련 토론회에서 발언 중인 김애화 회장')">
+      <div class="gallery-card reveal" data-cat="activity" data-year="2026" onclick="openLightbox('../assets/img/gallery/photo1.png', '항공기 소음 문제 및 경기국제공항 대안 마련 토론회에서 발언 중인 김애화 회장')">
         <div class="gallery-img-box">
           <span class="gallery-badge">토론회</span>
           <img src="../assets/img/gallery/photo1.png" alt="항공기 소음 문제 토론회" />
@@ -85,7 +115,7 @@
       </div>
 
       <!-- Card 3 -->
-      <div class="gallery-card reveal" data-year="2026" onclick="openLightbox('../assets/img/gallery/photo3.png', '화성국제공항 범시민단체 연합 공동 기자회견 성명서 발표')">
+      <div class="gallery-card reveal" data-cat="activity" data-year="2026" onclick="openLightbox('../assets/img/gallery/photo3.png', '화성국제공항 범시민단체 연합 공동 기자회견 성명서 발표')">
         <div class="gallery-img-box">
           <span class="gallery-badge">기자회견 / 집회</span>
           <img src="../assets/img/gallery/photo3.png" alt="화옹지구 후보지 선정 촉구 기자회견" />
@@ -102,7 +132,7 @@
 
       <!-- 2025년 -->
       <!-- Card 2 -->
-      <div class="gallery-card reveal" data-year="2025" onclick="openLightbox('../assets/img/gallery/photo2.png', '경기국제공항 유치 촉구 및 서부발전을 위한 정기 세미나 발표')">
+      <div class="gallery-card reveal" data-cat="activity" data-year="2025" onclick="openLightbox('../assets/img/gallery/photo2.png', '경기국제공항 유치 촉구 및 서부발전을 위한 정기 세미나 발표')">
         <div class="gallery-img-box">
           <span class="gallery-badge">세미나</span>
           <img src="../assets/img/gallery/photo2.png" alt="경기국제공항 유치 촉구 세미나" />
@@ -118,7 +148,7 @@
       </div>
 
       <!-- Card 4 -->
-      <div class="gallery-card reveal" data-year="2025" onclick="openLightbox('../assets/img/gallery/photo4.png', '제 1회 화성 서부발전 세미나 성료 기념 촬영')">
+      <div class="gallery-card reveal" data-cat="activity" data-year="2025" onclick="openLightbox('../assets/img/gallery/photo4.png', '제 1회 화성 서부발전 세미나 성료 기념 촬영')">
         <div class="gallery-img-box">
           <span class="gallery-badge">간담회</span>
           <img src="../assets/img/gallery/photo4.png" alt="제 1회 화성 서부발전 세미나 기념 촬영" />
@@ -135,7 +165,7 @@
 
       <!-- 2024년 -->
       <!-- Card 5 -->
-      <div class="gallery-card reveal" data-year="2024" onclick="openLightbox('../assets/img/gallery/photo_2024_1.png', '화성 화옹지구 환경 훼손 최소화를 위한 생태 환경 실증 조사')">
+      <div class="gallery-card reveal" data-cat="activity" data-year="2024" onclick="openLightbox('../assets/img/gallery/photo_2024_1.png', '화성 화옹지구 환경 훼손 최소화를 위한 생태 환경 실증 조사')">
         <div class="gallery-img-box">
           <span class="gallery-badge">환경 조사</span>
           <img src="../assets/img/gallery/photo_2024_1.png" alt="화옹지구 생태 환경 조사" />
@@ -151,7 +181,7 @@
       </div>
 
       <!-- Card 6 -->
-      <div class="gallery-card reveal" data-year="2024" onclick="openLightbox('../assets/img/gallery/photo_2024_2.png', '경기도의회 평화 광장 경기남부 국제공항 반영 촉구 궐기대회')">
+      <div class="gallery-card reveal" data-cat="activity" data-year="2024" onclick="openLightbox('../assets/img/gallery/photo_2024_2.png', '경기도의회 평화 광장 경기남부 국제공항 반영 촉구 궐기대회')">
         <div class="gallery-img-box">
           <span class="gallery-badge">기자회견 / 집회</span>
           <img src="../assets/img/gallery/photo_2024_2.png" alt="경기국제공항 촉구 집회" />
@@ -168,7 +198,7 @@
 
       <!-- 2023년 -->
       <!-- Card 7 -->
-      <div class="gallery-card reveal" data-year="2023" onclick="openLightbox('../assets/img/gallery/photo_2023_1.png', '화서협 부설 정책연구소 주관 서남부 발전 대토론회')">
+      <div class="gallery-card reveal" data-cat="activity" data-year="2023" onclick="openLightbox('../assets/img/gallery/photo_2023_1.png', '화서협 부설 정책연구소 주관 서남부 발전 대토론회')">
         <div class="gallery-img-box">
           <span class="gallery-badge">토론회</span>
           <img src="../assets/img/gallery/photo_2023_1.png" alt="화서협 정책연구 토론회" />
@@ -184,7 +214,7 @@
       </div>
 
       <!-- Card 8 -->
-      <div class="gallery-card reveal" data-year="2023" onclick="openLightbox('../assets/img/gallery/photo_2023_2.png', '여의도 국회 국토교통위원회 방문 및 청원 자료집 전달')">
+      <div class="gallery-card reveal" data-cat="activity" data-year="2023" onclick="openLightbox('../assets/img/gallery/photo_2023_2.png', '여의도 국회 국토교통위원회 방문 및 청원 자료집 전달')">
         <div class="gallery-img-box">
           <span class="gallery-badge">간담회</span>
           <img src="../assets/img/gallery/photo_2023_2.png" alt="국회 공식 청원 제출" />
@@ -201,7 +231,7 @@
 
       <!-- 2022년 -->
       <!-- Card 9 -->
-      <div class="gallery-card reveal" data-year="2022" onclick="openLightbox('../assets/img/gallery/photo_2022_1.png', '화성 서남부 소외 지역 주민 고령화 및 인프라 개선 주민간담회')">
+      <div class="gallery-card reveal" data-cat="activity" data-year="2022" onclick="openLightbox('../assets/img/gallery/photo_2022_1.png', '화성 서남부 소외 지역 주민 고령화 및 인프라 개선 주민간담회')">
         <div class="gallery-img-box">
           <span class="gallery-badge">간담회</span>
           <img src="../assets/img/gallery/photo_2022_1.png" alt="우정읍 주민간담회" />
@@ -217,7 +247,7 @@
       </div>
 
       <!-- Card 10 -->
-      <div class="gallery-card reveal" data-year="2022" onclick="openLightbox('../assets/img/gallery/photo_2022_2.png', '화성 서부권 주민 대상 경기국제공항 조속 추진 서명 운동 부스 운영')">
+      <div class="gallery-card reveal" data-cat="activity" data-year="2022" onclick="openLightbox('../assets/img/gallery/photo_2022_2.png', '화성 서부권 주민 대상 경기국제공항 조속 추진 서명 운동 부스 운영')">
         <div class="gallery-img-box">
           <span class="gallery-badge">서명 운동</span>
           <img src="../assets/img/gallery/photo_2022_2.png" alt="범시민 서명 운동 캠페인" />
@@ -232,6 +262,19 @@
         </div>
       </div>
     </div>
+
+    <!-- 사진이 없을 때 안내 -->
+    <div class="gallery-empty" id="galleryEmpty">
+      <div class="ge-icon">📷</div>
+      <p id="emptyMsg"></p>
+    </div>
+    <!--
+      [사진 추가 방법]
+      · 회원 한마당 사진: 아래 카드 형식을 복사하되 data-cat="members" 로 지정
+      · 협의회 활동기록 사진: data-cat="activity" 로 지정
+      · 이미지는 docs/assets/img/gallery/ 에 올리고, data-year 는 촬영 연도로 지정
+      · 연도 필터 버튼이 없는 새 연도는 위 gallery-filters 에 버튼을 추가
+    -->
   </div>
 </section>
 
@@ -280,41 +323,58 @@
     }
   });
 
-  // Filtering gallery items
+  // 분류(탭) + 연도 필터
   document.addEventListener('DOMContentLoaded', () => {
+    const tabs = document.querySelectorAll('.gallery-tab');
     const filterButtons = document.querySelectorAll('.filter-btn');
-    const galleryCards = document.querySelectorAll('.gallery-card');
+    const cards = document.querySelectorAll('.gallery-card');
+    const empty = document.getElementById('galleryEmpty');
+    const emptyMsg = document.getElementById('emptyMsg');
+    const catDesc = document.getElementById('catDesc');
+    const meta = {
+      members: { name: '회원 한마당', desc: '회원들이 함께한 모임, 봉사, 캠페인 참여 등 회원 중심의 활동 사진입니다.' },
+      activity: { name: '협의회 활동기록', desc: '협의회가 대내외에서 진행한 세미나, 기자회견, 간담회, 정책 방문 등 조직 활동 사진입니다.' }
+    };
+    const count = { members: 0, activity: 0 };
+    cards.forEach(c => { count[c.dataset.cat] = (count[c.dataset.cat] || 0) + 1; });
+    document.getElementById('count-members').textContent = count.members;
+    document.getElementById('count-activity').textContent = count.activity;
 
-    filterButtons.forEach(button => {
-      button.addEventListener('click', () => {
-        // Remove active class from all buttons
-        filterButtons.forEach(btn => btn.classList.remove('active'));
-        // Add active class to clicked button
-        button.classList.add('active');
+    let cat = (location.hash || '').replace('#', '');
+    if (!meta[cat]) cat = count.members > 0 ? 'members' : 'activity';
+    let year = 'all';
 
-        const filterValue = button.getAttribute('data-filter');
-
-        galleryCards.forEach(card => {
-          const cardYear = card.getAttribute('data-year');
-          
-          if (filterValue === 'all' || cardYear === filterValue) {
-            card.style.display = 'flex';
-            // Smooth fade-in
-            setTimeout(() => {
-              card.style.opacity = '1';
-              card.style.transform = 'scale(1)';
-            }, 50);
-          } else {
-            card.style.opacity = '0';
-            card.style.transform = 'scale(0.95)';
-            // Hide after transition ends
-            setTimeout(() => {
-              card.style.display = 'none';
-            }, 300);
-          }
-        });
+    function render() {
+      tabs.forEach(t => t.classList.toggle('active', t.dataset.cat === cat));
+      filterButtons.forEach(b => b.classList.toggle('active', b.dataset.filter === year));
+      catDesc.textContent = meta[cat].desc;
+      let shown = 0;
+      cards.forEach(card => {
+        const ok = card.dataset.cat === cat && (year === 'all' || card.dataset.year === year);
+        card.style.display = ok ? 'flex' : 'none';
+        if (ok) { card.style.opacity = '1'; card.style.transform = 'none'; shown++; }
       });
+      if (shown === 0) {
+        empty.style.display = 'block';
+        emptyMsg.innerHTML = (count[cat] === 0)
+          ? '<strong>' + meta[cat].name + '</strong> 사진을 준비하고 있습니다.<br/>회원 여러분의 활동 사진은 <a href="mailto:hwaongwest@gmail.com" style="color:var(--gold)">hwaongwest@gmail.com</a> 으로 보내 주세요.'
+          : '선택하신 연도에 등록된 사진이 없습니다.';
+      } else {
+        empty.style.display = 'none';
+      }
+    }
+
+    tabs.forEach(t => t.addEventListener('click', () => {
+      cat = t.dataset.cat; year = 'all';
+      history.replaceState(null, '', '#' + cat);
+      render();
+    }));
+    filterButtons.forEach(b => b.addEventListener('click', () => { year = b.dataset.filter; render(); }));
+    window.addEventListener('hashchange', () => {
+      const h = location.hash.replace('#', '');
+      if (meta[h]) { cat = h; year = 'all'; render(); }
     });
+    render();
   });
 </script>
 </body>
