@@ -2744,3 +2744,246 @@ a.ci-value:hover { color: var(--gold); }
   .nav-search-btn { order: 1; margin-left: 8px; width: 40px; height: 40px; }
   .search-overlay { padding: 7vh 14px 14px; }
 }
+
+/* ═══════════════════════════════════════════
+   경기남부국제공항 추진일정 (2026-12-20 기준)
+   ═══════════════════════════════════════════ */
+.as-status {
+  background: var(--navy);
+  color: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 36px 40px;
+  border: 1px solid rgba(200, 150, 42, 0.35);
+  box-shadow: var(--shadow);
+  margin-bottom: 28px;
+}
+.as-status-badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--gold-light);
+  border: 1px solid rgba(232, 184, 75, 0.45);
+  background: rgba(200, 150, 42, 0.12);
+  padding: 4px 12px;
+  border-radius: 100px;
+  margin-bottom: 14px;
+}
+.as-status h3 {
+  font-size: 1.5rem;
+  color: var(--white);
+  margin-bottom: 10px;
+}
+.as-status p {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.82);
+  line-height: 1.75;
+  margin: 0;
+  max-width: 920px;
+}
+.as-status p strong { color: var(--gold-light); }
+.as-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 24px;
+}
+.as-kpi {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  padding: 14px 12px;
+}
+.as-kpi strong {
+  display: block;
+  font-family: 'Noto Serif KR', serif;
+  font-size: 1.25rem;
+  color: var(--gold-light);
+  line-height: 1.2;
+  white-space: nowrap;
+}
+.as-kpi span {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.75);
+  line-height: 1.45;
+}
+.as-kpi.is-now {
+  border-color: var(--gold);
+  background: rgba(200, 150, 42, 0.16);
+}
+.as-filter {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 0 0 24px;
+}
+.as-chip {
+  border: 1.5px solid rgba(10, 22, 40, 0.14);
+  background: var(--white);
+  color: var(--text-light);
+  font-family: 'Noto Sans KR', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 8px 18px;
+  border-radius: 100px;
+  cursor: pointer;
+  transition: var(--transition);
+}
+.as-chip:hover { border-color: var(--gold); color: var(--navy); }
+.as-chip.active { background: var(--navy); border-color: var(--navy); color: var(--white); }
+.as-group { margin-bottom: 28px; }
+.as-group[hidden] { display: none; }
+.as-group-title {
+  font-size: 1.05rem;
+  color: var(--navy);
+  margin-bottom: 16px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--gold-pale);
+}
+.as-timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.as-item {
+  display: grid;
+  grid-template-columns: 140px minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+.as-date-main {
+  display: block;
+  font-family: 'Noto Serif KR', serif;
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--navy);
+  line-height: 1.35;
+}
+.as-state {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 10px;
+  border-radius: 100px;
+  line-height: 1.5;
+}
+.as-state.upcoming { background: rgba(200, 150, 42, 0.16); color: #8a5f0a; }
+.as-state.done { background: rgba(22, 163, 74, 0.12); color: var(--green); }
+.as-state.undecided { background: rgba(10, 22, 40, 0.08); color: var(--text-light); }
+.as-card {
+  background: var(--white);
+  border: 1px solid rgba(200, 150, 42, 0.22);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  box-shadow: 0 2px 12px rgba(10, 22, 40, 0.05);
+}
+.as-card.is-key { border-color: var(--gold); box-shadow: 0 4px 18px rgba(200, 150, 42, 0.18); }
+.as-card h4 {
+  font-size: 1.05rem;
+  color: var(--navy);
+  margin-bottom: 8px;
+  line-height: 1.45;
+}
+.as-card p {
+  font-size: 0.9rem;
+  color: var(--text-light);
+  line-height: 1.7;
+  margin: 0 0 8px;
+}
+.as-card p:last-child { margin-bottom: 0; }
+.as-card ul {
+  margin: 4px 0 8px;
+  padding-left: 18px;
+  font-size: 0.88rem;
+  color: var(--text-light);
+  line-height: 1.7;
+}
+.as-card ul:last-child { margin-bottom: 0; }
+.as-src {
+  font-size: 0.78rem;
+  color: var(--text-light);
+  border-top: 1px dashed rgba(10, 22, 40, 0.12);
+  padding-top: 10px;
+  margin-top: 12px;
+  line-height: 1.7;
+}
+.as-src a { color: var(--accent); font-weight: 600; }
+.as-src a:hover { text-decoration: underline; }
+.as-note {
+  margin-top: 28px;
+  background: var(--off-white);
+  border-left: 4px solid var(--gold);
+  border-radius: var(--radius);
+  padding: 24px 28px;
+  border-top: 1px solid rgba(200, 150, 42, 0.15);
+  border-right: 1px solid rgba(200, 150, 42, 0.15);
+  border-bottom: 1px solid rgba(200, 150, 42, 0.15);
+}
+.as-note h4 {
+  font-size: 0.98rem;
+  color: var(--navy);
+  margin-bottom: 10px;
+}
+.as-note ul {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 0.85rem;
+  color: var(--text-light);
+  line-height: 1.75;
+}
+.as-note li + li { margin-top: 4px; }
+.as-more { margin-top: 20px; text-align: center; }
+@media (max-width: 960px) {
+  .as-kpi-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .as-status { padding: 26px 22px; }
+  .as-status h3 { font-size: 1.25rem; }
+  .as-kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .as-item { grid-template-columns: 1fr; gap: 6px; }
+  .as-date { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .as-state { margin-top: 0; }
+  .as-card { padding: 16px 18px; }
+  .as-note { padding: 20px 20px; }
+}
+
+/* 홈·정책 페이지 다크 박스용 추진일정 요약 */
+.as-dark-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: left;
+}
+.as-dark-list li {
+  display: grid;
+  grid-template-columns: 118px minmax(0, 1fr);
+  gap: 12px;
+  align-items: baseline;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.82);
+  line-height: 1.6;
+}
+.as-dark-list li b {
+  color: var(--gold-light);
+  font-family: 'Noto Serif KR', serif;
+  font-size: 0.92rem;
+  white-space: nowrap;
+}
+.as-dark-list li.is-now { border-color: var(--gold); background: rgba(200, 150, 42, 0.16); }
+.as-dark-foot { margin: 14px 0 0; font-size: 0.78rem; color: rgba(255, 255, 255, 0.55); line-height: 1.6; text-align: left; }
+.as-dark-foot a { color: var(--gold-light); font-weight: 700; }
+@media (max-width: 640px) {
+  .as-dark-list li { grid-template-columns: 1fr; gap: 2px; }
+}
