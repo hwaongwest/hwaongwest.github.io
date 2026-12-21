@@ -290,9 +290,10 @@ h1, h2, h3, h4 {
   backdrop-filter: blur(4px);
   z-index: 998;
   opacity: 0;
+  pointer-events: none;
   transition: opacity .35s;
 }
-.nav-overlay.visible { opacity: 1; }
+.nav-overlay.visible { opacity: 1; pointer-events: auto; }
 
 /* --- HERO --- */
 .hero {
