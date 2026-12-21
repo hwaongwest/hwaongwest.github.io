@@ -1,12 +1,12 @@
-﻿# 화성시 화옹지구 서부 발전 협의회 (화서협)
+﻿# 화성시 서부 발전 협의회 (화서협)
 
-**HHWDC — Hwaseong-city Hwaong-district WeStern Development Council**
+**HWDC — Hwaseong-city WeStern Development Council**
 
 🌐 https://hwaongwest.github.io
 
 ## 소개
 
-화성시 화옹지구 서부 발전 협의회 (화서협)의 공식 홈페이지입니다.  
+화성시 서부 발전 협의회 (화서협)의 공식 홈페이지입니다.  
 경기남부 국제공항(경기국제공항)의 화옹지구 입지 확정 및 조속한 추진을 위한 청원·정책 자료를 제공합니다.
 
 ## 주요 내용
@@ -22,4 +22,4 @@
 
 ---
 
-© 2026 화성시 화옹지구 서부 발전 협의회 (화서협) 
+© 2026 화성시 서부 발전 협의회 (화서협) 

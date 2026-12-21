@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════
-   HHWDC — Main JavaScript
+   HWDC — Main JavaScript
    ═══════════════════════════════════════════ */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -241,7 +241,7 @@ document.addEventListener('DOMContentLoaded', () => {
     el.textContent = new Date().getFullYear();
   });
 
-  console.log('🛫 HHWDC — 화성시 화옹지구 서부 발전 협의회 (화서협) 웹사이트 로드 완료');
+  console.log('🛫 HWDC — 화성시 서부 발전 협의회 (화서협) 웹사이트 로드 완료');
 });
 
 /* ═══════════════════════════════════════════

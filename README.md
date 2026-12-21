@@ -1,13 +1,13 @@
-# 화성시 화옹지구 서부 발전 협의회 (화서협)
-(HHWDC: Hwaseong-city Hwaong-district WeStern Development Council)
+# 화성시 서부 발전 협의회 (화서협)
+(HWDC: Hwaseong-city WeStern Development Council)
 
 <p align="center">
-  <img src="docs/assets/img/logo.png" alt="HHWDC Logo" width="450">
+  <img src="docs/assets/img/logo.png" alt="HWDC Logo" width="450">
 </p>
 
-[화성시 화옹지구 서부 발전 협의회 (화서협) 공식 웹사이트](https://hwaongwest.github.io/)
+[화성시 서부 발전 협의회 (화서협) 공식 웹사이트](https://hwaongwest.github.io/)
 
-경기남부권의 항공수요, 물류 경쟁력, 그리고 수도권 남부와 서해안권의 균형발전을 도모하기 위한 화성시 화옹지구 서부 발전 협의회 (화서협)(HHWDC)의 공식 웹페이지 저장소입니다.
+경기남부권의 항공수요, 물류 경쟁력, 그리고 수도권 남부와 서해안권의 균형발전을 도모하기 위한 화성시 서부 발전 협의회 (화서협)(HWDC)의 공식 웹페이지 저장소입니다.
 
 ## 🔎 한눈에 보기 (At a Glance)
 
@@ -69,7 +69,7 @@ sequenceDiagram
     B->>B: Honeypot(_honey) 봇 검증
     B->>FS: fetch() 비동기 POST (AJAX)
     Note over B,FS: 엔드포인트<br/>https://formsubmit.co/ajax/hwaongwest@gmail.com
-    FS->>M: 이메일 전송 (제목 [HHWDC] 자동 분류)
+    FS->>M: 이메일 전송 (제목 [HWDC] 자동 분류)
     FS-->>B: JSON 응답 (성공 / 실패)
     B-->>U: 제출 완료 안내 메시지 표시
     M->>M: 운영진 확인 및 후속 대응
@@ -108,7 +108,7 @@ flowchart LR
 * **주요 보안 및 관리 설정**:
   * **스팸 방지 (Honeypot)**: 봇의 자동 제출을 차단하기 위해 숨겨진 필드 `_honey` 사용
   * **캡차 비활성화 (`_captcha: false`)**: 백그라운드 AJAX 전송을 방해하지 않도록 캡차 비활성화
-  * **이메일 제목 커스텀 (`_subject`)**: `[HHWDC] 새로운 의견 및 지지 표명 서명 제출` 로 자동 분류 설정
+  * **이메일 제목 커스텀 (`_subject`)**: `[HWDC] 새로운 의견 및 지지 표명 서명 제출` 로 자동 분류 설정
 * **최초 활성화 방법**:
   1. 홈페이지 문의 폼에 테스트 정보를 입력하여 제출을 진행합니다.
   2. 수신 이메일 주소(`hwaongwest@gmail.com`)로 전송된 **"FormSubmit Activation"** 활성화 메일을 확인합니다.
@@ -121,4 +121,4 @@ flowchart LR
 | :--- | :---: | :--- | :--- |
 | `01_화성화옹지구_서부발전협의회_청원요약서_20260321.pdf` | PDF 문서 | 국토교통부 장관 및 경기도 지사에게 제출된 공식 청원서의 주요 핵심 내용을 요약한 문서 | [바로가기](./docs/document/01_화성화옹지구_서부발전협의회_청원요약서_20260321.pdf) |
 | `02_화성화옹지구_서부발전협의회_경기국제공항추진_청원서_2026321.pdf` | PDF 문서 | 경기국제공항 화옹지구 입지 확정과 조속한 추진을 촉구하는 상세 공식 청원서 본문 | [바로가기](./docs/document/02_화성화옹지구_서부발전협의회_경기국제공항추진_청원서_2026321.pdf) |
-| `poster_must_be_hh_20260601.png` | PNG 이미지 | 화성화옹지구 경기국제공항 유치 추진을 위한 HHWDC 공식 A3 포스터/팸플릿 홍보 이미지 | [바로가기](./docs/document/poster_must_be_hh_20260601.png) |
+| `poster_must_be_hh_20260601.png` | PNG 이미지 | 화성화옹지구 경기국제공항 유치 추진을 위한 HWDC 공식 A3 포스터/팸플릿 홍보 이미지 | [바로가기](./docs/document/poster_must_be_hh_20260601.png) |
