@@ -166,6 +166,18 @@
         gap: 32px;
       }
     }
+    /* ---- 사무소 위치 ---- */
+    .office-section { margin: 3rem 0; }
+    .office-card { display:grid; grid-template-columns: 1fr 1.1fr; gap:0; background:#fff; border:1px solid rgba(201,168,76,.35); border-radius:16px; overflow:hidden; box-shadow:0 8px 28px rgba(10,22,40,.10); }
+    .office-info { padding:2rem 2rem; display:flex; flex-direction:column; justify-content:center; }
+    .office-info h3 { font-size:1.25rem; color:#0a1628; margin:0 0 1rem; }
+    .office-addr { font-size:1.05rem; font-weight:700; color:#0a1628; margin-bottom:.4rem; }
+    .office-meta { color:#5b6b82; font-size:.92rem; line-height:1.7; margin:0 0 1.2rem; }
+    .office-btn { align-self:flex-start; display:inline-block; padding:.55rem 1.1rem; border-radius:999px; background:var(--gold,#c9a84c); color:#0a1628; font-weight:700; font-size:.9rem; text-decoration:none; }
+    .office-map { position:relative; min-height:300px; background:#0a1628; }
+    .office-map img { width:100%; height:100%; object-fit:cover; display:block; }
+    .office-map .map-credit { position:absolute; right:.6rem; bottom:.4rem; font-size:.7rem; color:rgba(255,255,255,.8); text-shadow:0 1px 2px rgba(0,0,0,.7); }
+    @media (max-width:760px) { .office-card { grid-template-columns:1fr; } .office-map { height:340px; min-height:0; } .office-map img { object-position:40% 62%; } .office-info { padding:1.5rem 1.3rem; } }
   </style>
 </head>
 <body>
@@ -270,6 +282,26 @@
         <div class="about-icon">🤝</div>
         <h3>협력 대상</h3>
         <p>국토교통부, 경기도, 화성시, 평택시, 수원시 등 관계 기관과 생산적·실질적 협의를 통해 지역 간 불균형 해소 및 서해안권 인프라 개선을 지속적으로 추진합니다.</p>
+      </div>
+    </div>
+
+    <!-- 사무소 위치 -->
+    <div class="office-section reveal" id="office">
+      <div class="section-header">
+        <h2 class="section-title">협의회 사무소 위치</h2>
+        <p class="section-desc">화성시 화옹지구 서부 발전 협의회의 주된 사무소 안내</p>
+      </div>
+      <div class="office-card">
+        <div class="office-info">
+          <h3>📍 주된 사무소</h3>
+          <div class="office-addr">경기도 화성시 우정읍 원안길 146-4</div>
+          <p class="office-meta">우정읍 원안리 일원에 위치해 있습니다. 방문을 원하시면 사전에 이메일(<a href="mailto:hwaongwest@gmail.com">hwaongwest@gmail.com</a>)로 문의해 주시기 바랍니다.</p>
+          <a class="office-btn" href="https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%ED%99%94%EC%84%B1%EC%8B%9C%20%EC%9A%B0%EC%A0%95%EC%9D%8D%20%EC%9B%90%EC%95%88%EA%B8%B8%20146-4" target="_blank" rel="noopener">카카오맵에서 보기 →</a>
+        </div>
+        <div class="office-map">
+          <img src="../assets/img/office_map.jpg" alt="협의회 사무소 위치 위성지도 (경기도 화성시 우정읍 원안길 146-4)" loading="lazy" />
+          <span class="map-credit">지도 © Kakao</span>
+        </div>
       </div>
     </div>
 
